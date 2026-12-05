@@ -1,0 +1,61 @@
+{
+  "config": {
+    "excludeMergePMTiles": false,
+    "excludePublicRepo": false,
+    "excludeGitHubReleases": false,
+    "excludeCatalogJson": false,
+    "excludeViewerData": false,
+    "excludeGitManagement": false
+  },
+  "history": [],
+  "history_limit": 10,
+  "over1GB": false,
+  "region_blocks": {
+    "hokkaido": ["01"],
+    "tohoku": ["02", "03", "04", "05", "06", "07"],
+    "kanto": ["08", "09", "10", "11", "12", "13", "14"],
+    "chubu": ["15", "16", "17", "18", "19", "20", "21", "22", "23", "24"],
+    "kansai": ["25", "26", "27", "28", "29", "30"],
+    "chugoku": ["31", "32", "33", "34", "35"],
+    "shikoku": ["36", "37", "38", "39"],
+    "kyushu": ["40", "41", "42", "43", "44", "45", "46", "47"]
+  },
+  "paths": {
+    "hokkaido": {
+      "relPath": "../MSAB_PD_raw_pmtiles_tohoku_hokkaido",
+      "bytes": null
+    },
+    "tohoku": {
+      "relPath": "../MSAB_PD_raw_pmtiles_tohoku_tohoku",
+      "bytes": null
+    },
+    "kanto": {
+      "relPath": "../MSAB_PD_raw_pmtiles_tohoku_kanto",
+      "bytes": null
+    },
+    "chubu": {
+      "relPath": "../MSAB_PD_raw_pmtiles_tohoku_chubu",
+      "bytes": null
+    },
+    "kansai": {
+      "relPath": "../MSAB_PD_raw_pmtiles_tohoku_kansai",
+      "bytes": null
+    },
+    "chugoku": {
+      "relPath": "../MSAB_PD_raw_pmtiles_tohoku_chugoku",
+      "bytes": null
+    },
+    "shikoku": {
+      "relPath": "../MSAB_PD_raw_pmtiles_tohoku_shikoku",
+      "bytes": null
+    },
+    "kyushu": {
+      "relPath": "../MSAB_PD_raw_pmtiles_tohoku_kyushu",
+      "bytes": null
+    }
+  },
+  "JsonInformation": {
+    "fileName": "paths.config.json",
+    "FullPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\MSAB_PD_raw_pmtiles_tohoku\\paths.config.json"
+  }
+}
